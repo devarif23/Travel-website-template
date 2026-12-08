@@ -5,7 +5,7 @@ import heroBg from "../assets/hero-bg.jpg";
 const Hero = () => {
     return (
         <section
-            className="relative min-h-[420px] sm:min-h-[480px] md:min-h-[500px] lg:min-h-[550px] bg-cover bg-center bg-no-repeat overflow-hidden flex items-center justify-center rounded-xl mb-12 md:mb-20 lg:mb-24"
+            className="relative min-h-105 sm:min-h-120 md:min-h-125 lg:min-h-137.5 bg-cover bg-center bg-no-repeat overflow-hidden flex items-center justify-center rounded-xl mb-12 md:mb-20 lg:mb-24"
             style={{
                 backgroundImage: `url(${heroBg})`,
             }}
@@ -14,7 +14,7 @@ const Hero = () => {
             <div className="absolute inset-0 bg-black/35"></div>
 
             {/* Hero Content */}
-            <div className="relative z-10 w-full max-w-[850px] mx-auto px-4 sm:px-6 text-center py-12 sm:py-16">
+            <div className="relative z-10 w-full max-w-212.5 mx-auto px-4 sm:px-6 text-center py-12 sm:py-16">
 
                 {/* Heading */}
                 <h1 className="text-white text-3xl sm:text-4xl md:text-5xl lg:text-[64px] font-extrabold leading-tight tracking-tight mb-4 sm:mb-5">
@@ -22,7 +22,7 @@ const Hero = () => {
                 </h1>
 
                 {/* Description */}
-                <p className="text-white/90 text-sm sm:text-base font-normal leading-6 sm:leading-7 max-w-[600px] mx-auto mb-7 sm:mb-9">
+                <p className="text-white/90 text-sm sm:text-base font-normal leading-6 sm:leading-7 max-w-150 mx-auto mb-7 sm:mb-9">
                     Dolor sit amet consectetur. Nullam suspendisse vitae
                     ultricies dolor adipiscing. In et odio enim quis
                     sapien urna eu phasellus.
