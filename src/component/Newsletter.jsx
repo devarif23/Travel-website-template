@@ -1,6 +1,6 @@
 
 import { useState } from "react";
-import newsletterImage from "../assets/newsletter.jpg";
+import newsletterImage from "../assets/Newsletter.jpg";
 
 const Newsletter = () => {
     const [formData, setFormData] = useState({

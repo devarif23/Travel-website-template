@@ -15,10 +15,6 @@ const router = createBrowserRouter([
     element: <Root />,
     children: [
       { index: true, Component: Home},
-
-    {
-      // path : "/mobail" , element: <Mobail/>
-    }
     ]
   }
 ]);
